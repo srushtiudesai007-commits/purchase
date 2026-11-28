@@ -8,8 +8,10 @@ else:
       disc = amt*0.15
 
 after_disc=amt-disc
-final=after_disc
+gst=after_disc *0.05
+final=after_disc + gst
 
 print("Amount: ",amt)
 print("Discount: ",disc)
+print("GST :",gst)
 print("Final Amount:",final)
